@@ -3187,12 +3187,12 @@
         "locations": [
           {
             "name": "Gənclik",
-            "standard": "",
-            "comfort": "",
-            "vip": "",
-            "standard_round": "",
-            "comfort_round": "",
-            "vip_round": "",
+            "standard": "70 AZN",
+            "comfort": "80 AZN",
+            "vip": "100 AZN",
+            "standard_round": "140 AZN",
+            "comfort_round": "160 AZN",
+            "vip_round": "180 AZN",
             "type": "Digər"
           },
           {
@@ -4133,6 +4133,12 @@
   "ratings": [],
   "driverRatings": [],
   "audit": [
+    {
+      "id": "AUD-1795588353456-uqua7p",
+      "timestamp": 1795588353456,
+      "type": "legacyAdminFullSave",
+      "admin": "admin_taxitime"
+    },
     {
       "id": "AUD-1793797729712-1sp4ee",
       "timestamp": 1793797729712,
@@ -7460,12 +7466,12 @@
         "locations": [
           {
             "name": "Gənclik",
-            "standard": "",
-            "comfort": "",
-            "vip": "",
-            "standard_round": "",
-            "comfort_round": "",
-            "vip_round": "",
+            "standard": "70 AZN",
+            "comfort": "80 AZN",
+            "vip": "100 AZN",
+            "standard_round": "140 AZN",
+            "comfort_round": "160 AZN",
+            "vip_round": "180 AZN",
             "type": "Digər"
           },
           {
@@ -7574,5 +7580,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1793797640854
+  "pricesUpdatedAt": 1795588345998
 }
