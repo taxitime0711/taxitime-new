@@ -3332,6 +3332,16 @@
       "title": "Çatdırılma xidməti",
       "description": "Bağlama, sənəd və sifarişlərinizin operativ çatdırılması.",
       "image": "0003.jpg"
+    },
+    {
+      "title": "24/7",
+      "description": "24 saat xidmətinizdəyik",
+      "image": "0007.jpg"
+    },
+    {
+      "title": "Korporativ taksi xidməti",
+      "description": "Korporativ taksi sifarişi",
+      "image": "0008.jpg"
     }
   ],
   "cars": [
@@ -4140,8 +4150,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796996145262-ap66q7",
-      "timestamp": 1796996145262,
+      "id": "AUD-1796997513267-we1iu3",
+      "timestamp": 1796997513267,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7592,5 +7602,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796996130203
+  "pricesUpdatedAt": 1796997498066
 }
