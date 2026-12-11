@@ -3311,27 +3311,27 @@
     {
       "title": "Komfortlu xidmət",
       "description": "Müasir avtomobillərlə rahat və təhlükəsiz səfərlər.",
-      "image": "uploads/services/1787387153672-24755-dkwllgrzrngwmm8aquxrmq.jpg"
+      "image": "0006.jpg"
     },
     {
       "title": "VIP xidmət",
       "description": "Premium avtomobillər, yüksək səviyyəli komfort və xüsusi xidmət.",
-      "image": "uploads/services/1787387003420-whatsapp-image-2026-05-15-at-14-22-12.jpeg"
-    },
-    {
-      "title": "Çatdırılma xidməti",
-      "description": "Bağlama, sənəd və sifarişlərinizin operativ çatdırılması.",
-      "image": "BDkdtxXwJqJxQcVqE7RrVtVn00xm7Ao7epovEMyuWkAkx_XBoxNY7KcTK794YeCgdmuu3FzEZt0huLjUaBXOSbtoHNiCAiIUmMHDyfBX9rfOJUqlRP2GEsbC2IeczmveJzjlYHjAVDnUQ24WysKZKbqt7MAnx1.jpg"
+      "image": "0005.jpg"
     },
     {
       "title": "Ayıq sürücü xidməti",
       "description": "Öz avtomobilinizlə evinizə təhlükəsiz çatmağın etibarlı yolu.",
-      "image": "8WhLVlBseo7xjn2ESae0UtJrXm4b4xZMe7DWqkLHEBjf56wfNFKu7TgxSs5jCuTPAM4hCvdyH3mT50rZLwCDv9Z-tq9ozWuZ424Cns-UbSblw-FK_jtkLAODbABWsS0PHhW3Hbpfboj-JqlG3pB4kvDBBam1y2EmkP-e_i8sokjtyHelpj3wDSEjXZTxJq-X.jpg"
+      "image": "0002.jpg"
     },
     {
       "title": "Qrup daşınması",
       "description": "Ailə, kollektiv, turizm və tədbirlər üçün rahat mikroavtobuslar.",
-      "image": ""
+      "image": "0001.jpg"
+    },
+    {
+      "title": "Çatdırılma xidməti",
+      "description": "Bağlama, sənəd və sifarişlərinizin operativ çatdırılması.",
+      "image": "0003.jpg"
     }
   ],
   "cars": [
@@ -4140,8 +4140,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796995816598-ed5vex",
-      "timestamp": 1796995816598,
+      "id": "AUD-1796996048364-xp6rp8",
+      "timestamp": 1796996048364,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7592,5 +7592,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796995801278
+  "pricesUpdatedAt": 1796996033172
 }
