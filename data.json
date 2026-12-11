@@ -3309,7 +3309,7 @@
       "name": "Bakı Sədərək"
     },
     {
-      "title": "Komfortlu xidmət",
+      "title": "Komfortlu taksi",
       "description": "Müasir avtomobillərlə rahat və təhlükəsiz səfərlər.",
       "image": "0006.jpg"
     },
@@ -4140,8 +4140,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796996048364-xp6rp8",
-      "timestamp": 1796996048364,
+      "id": "AUD-1796996145262-ap66q7",
+      "timestamp": 1796996145262,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7592,5 +7592,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796996033172
+  "pricesUpdatedAt": 1796996130203
 }
