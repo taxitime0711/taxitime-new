@@ -3303,14 +3303,14 @@
   },
   "services": [
     {
-      "title": "24/7 Xidmət",
-      "description": "Günün istənilən saatı sifariş qəbul edilir.",
-      "image": "quba-baki.jpg",
+      "title": "Hava limanı transferi",
+      "description": "Vaxtında qarşılama, rahat səfər və yola salma xidməti.",
+      "image": "0004.jpg",
       "name": "Bakı Sədərək"
     },
     {
-      "title": "Komfortlu Avtomobillər",
-      "description": "Təmiz və rahat salon.",
+      "title": "Komfortlu xidmət",
+      "description": "Müasir avtomobillərlə rahat və təhlükəsiz səfərlər.",
       "image": "uploads/services/1787387153672-24755-dkwllgrzrngwmm8aquxrmq.jpg"
     },
     {
@@ -3327,6 +3327,11 @@
       "title": "Ayıq sürücü xidməti",
       "description": "Öz avtomobilinizlə evinizə təhlükəsiz çatmağın etibarlı yolu.",
       "image": "8WhLVlBseo7xjn2ESae0UtJrXm4b4xZMe7DWqkLHEBjf56wfNFKu7TgxSs5jCuTPAM4hCvdyH3mT50rZLwCDv9Z-tq9ozWuZ424Cns-UbSblw-FK_jtkLAODbABWsS0PHhW3Hbpfboj-JqlG3pB4kvDBBam1y2EmkP-e_i8sokjtyHelpj3wDSEjXZTxJq-X.jpg"
+    },
+    {
+      "title": "Qrup daşınması",
+      "description": "Ailə, kollektiv, turizm və tədbirlər üçün rahat mikroavtobuslar.",
+      "image": ""
     }
   ],
   "cars": [
@@ -4135,8 +4140,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796995572107-ao9aoj",
-      "timestamp": 1796995572107,
+      "id": "AUD-1796995816598-ed5vex",
+      "timestamp": 1796995816598,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7587,5 +7592,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796995556928
+  "pricesUpdatedAt": 1796995801278
 }
