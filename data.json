@@ -3324,9 +3324,14 @@
       "image": "uploads/services/1787387003420-whatsapp-image-2026-05-15-at-14-22-12.jpeg"
     },
     {
-      "name": "",
+      "title": "Çatdırılma xidməti",
       "description": "",
-      "title": "Ayıq sürücü xidməti"
+      "image": "BDkdtxXwJqJxQcVqE7RrVtVn00xm7Ao7epovEMyuWkAkx_XBoxNY7KcTK794YeCgdmuu3FzEZt0huLjUaBXOSbtoHNiCAiIUmMHDyfBX9rfOJUqlRP2GEsbC2IeczmveJzjlYHjAVDnUQ24WysKZKbqt7MAnx1.jpg"
+    },
+    {
+      "title": "Ayıq sürücü xidməti",
+      "description": "",
+      "image": "8WhLVlBseo7xjn2ESae0UtJrXm4b4xZMe7DWqkLHEBjf56wfNFKu7TgxSs5jCuTPAM4hCvdyH3mT50rZLwCDv9Z-tq9ozWuZ424Cns-UbSblw-FK_jtkLAODbABWsS0PHhW3Hbpfboj-JqlG3pB4kvDBBam1y2EmkP-e_i8sokjtyHelpj3wDSEjXZTxJq-X.jpg"
     }
   ],
   "cars": [
@@ -4135,8 +4140,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796994676237-5npjxb",
-      "timestamp": 1796994676237,
+      "id": "AUD-1796994833925-ie6o12",
+      "timestamp": 1796994833925,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7587,5 +7592,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796994660998
+  "pricesUpdatedAt": 1796994818365
 }
