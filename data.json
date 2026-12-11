@@ -3325,12 +3325,12 @@
     },
     {
       "title": "Çatdırılma xidməti",
-      "description": "",
+      "description": "Bağlama, sənəd və sifarişlərinizin operativ çatdırılması.",
       "image": "BDkdtxXwJqJxQcVqE7RrVtVn00xm7Ao7epovEMyuWkAkx_XBoxNY7KcTK794YeCgdmuu3FzEZt0huLjUaBXOSbtoHNiCAiIUmMHDyfBX9rfOJUqlRP2GEsbC2IeczmveJzjlYHjAVDnUQ24WysKZKbqt7MAnx1.jpg"
     },
     {
       "title": "Ayıq sürücü xidməti",
-      "description": "",
+      "description": "Öz avtomobilinizlə evinizə təhlükəsiz çatmağın etibarlı yolu.",
       "image": "8WhLVlBseo7xjn2ESae0UtJrXm4b4xZMe7DWqkLHEBjf56wfNFKu7TgxSs5jCuTPAM4hCvdyH3mT50rZLwCDv9Z-tq9ozWuZ424Cns-UbSblw-FK_jtkLAODbABWsS0PHhW3Hbpfboj-JqlG3pB4kvDBBam1y2EmkP-e_i8sokjtyHelpj3wDSEjXZTxJq-X.jpg"
     }
   ],
@@ -4140,8 +4140,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796994833925-ie6o12",
-      "timestamp": 1796994833925,
+      "id": "AUD-1796994891051-mmlzu4",
+      "timestamp": 1796994891051,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7592,5 +7592,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796994818365
+  "pricesUpdatedAt": 1796994875789
 }
