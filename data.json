@@ -3314,13 +3314,8 @@
       "image": "uploads/services/1787387153672-24755-dkwllgrzrngwmm8aquxrmq.jpg"
     },
     {
-      "title": "Təhlükəsiz Səfər",
-      "description": "Peşəkar sürücülərlə rahat yol.",
-      "image": "uploads/services/1787386939667-2687682.jpg"
-    },
-    {
-      "title": "Taksi ofisi",
-      "description": "VIP",
+      "title": "VIP xidmət",
+      "description": "Premium avtomobillər, yüksək səviyyəli komfort və xüsusi xidmət.",
       "image": "uploads/services/1787387003420-whatsapp-image-2026-05-15-at-14-22-12.jpeg"
     },
     {
@@ -4140,8 +4135,8 @@
   "driverRatings": [],
   "audit": [
     {
-      "id": "AUD-1796994891051-mmlzu4",
-      "timestamp": 1796994891051,
+      "id": "AUD-1796995569447-kq759t",
+      "timestamp": 1796995569447,
       "type": "legacyAdminFullSave",
       "admin": "admin_taxitime"
     },
@@ -7592,5 +7587,5 @@
       }
     }
   },
-  "pricesUpdatedAt": 1796994875789
+  "pricesUpdatedAt": 1796995552840
 }
